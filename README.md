@@ -32,8 +32,6 @@ Ziel ist es, einen funktionierenden Key zu finden – nicht durch Bruteforce des
 | #6 | [`CrackMe #6.jar`](CrackMe%20%236.jar) | ★★★☆☆ | 2,5 Stunden | Ein Schloss aufknacken | alphanumerisch | ✗ |
 | #7 | [`CrackMe #7.jar`](CrackMe%20%237.jar) | ★☆☆☆☆ | 30 Minuten | Für Anfänger | Hex | ✗ |
 
-Die ausführlichen Lösungen liegen zusätzlich in [`solutions/`](solutions/).
-
 ---
 
 <a name="crackme-1"></a>
@@ -164,8 +162,6 @@ Die ersten Glieder:
 
 Verifiziert gegen die unveränderte Original-JAR wurden u. a. `-2147473076`, `-1962923700`, `-1895814836` und `-16766644`. Nicht-Folgenglieder wie `-2147473077`, `-1111111111` oder `2147483647` werden abgelehnt.
 
-Vollständige Lösung: [`solutions/crackme-1.md`](solutions/crackme-1.md)
-
 </details>
 
 ---
@@ -268,7 +264,5 @@ String key = new StringBuilder(n.toString(16).toUpperCase())
 **Gültiger Key: `2E00D4B2F2370B7D`**
 
 Abgelehnt werden u. a. `15542048963542891100` selbst, `D7B0732F2B4D00E2` (reverse fehlt), `BCC3518764686613` und `CE253AD7C5942256`.
-
-Vollständige Lösung: [`solutions/crackme-4.md`](solutions/crackme-4.md)
 
 </details>
